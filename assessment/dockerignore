@@ -1,0 +1,14 @@
+# Ignore build output and Gradle cache
+build/
+.gradle/
+
+# Ignore IDE and system files
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Ignore Git files
+.git
+.gitignore
+
